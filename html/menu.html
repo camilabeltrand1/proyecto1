@@ -1,20 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menú</title>
-    <style>
-      body {
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <style>
+    body {
       font-family: Arial, sans-serif;
       background-color: #f4f6f8;
       padding: 20px;
     }
+    .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background-color: pink;
+}
 
     h1 {
       margin-bottom: 10px;
-    }
-      .disponible-card{
+    } 
+    .disponible-card {
       width: 400px;
       padding: 15px;
       background-color: #ffffff;
@@ -23,40 +33,47 @@
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
       display: flex;
       flex-direction: column;
-      }
-      #panel {
-  display: none;
-}
-    </style>
+    }
+
+    #panel {
+      display: none;
+    }
+  </style>
 </head>
+
 <body>
-  <nav class="navbar ">
-    <h1>Bienvenido a tu wallet</h1>
-    <button onclick="window.location.href='login.html'">
-  Cerrar sesión
-</button>
-<a href="login.html" class="btn btn-outline-secondary btn-sm">Cerrar Sesión</a>
+  <header>
+  <nav class="navbar navbar-light bg-light px-4">
+    <h1 class="mb-0">Bienvenido a tu wallet</h1>
+
+    <button class="btn btn-outline-danger"
+      onclick="window.location.href='login.html'">
+      Cerrar sesión
+    </button>
   </nav>
-    <div class="datos-card">
-      <button id="btn-toggle" class="btn">Datos de la cuenta</button>
+</header>
 
-      <div id="panel">
-          <p>Nombre</p>
-          <p>RUT</p>
-          <p>Numero de cuenta: xxx-xxx-xxx </p>
-      </div>
 
+  <div class="datos-card">
+    <button id="btn-toggle" class="btn">Datos de la cuenta</button>
+
+    <div id="panel">
+      <p>Nombre</p>
+      <p>RUT</p>
+      <p>Numero de cuenta: xxx-xxx-xxx </p>
     </div>
 
-    <div class="disponible-card">
-      <label for="balance">Saldo disponible:</label>
-      <h3 class="saldo">60000</h3>
-      <button class="btn-mov" onclick="window.location.href='transacciones.html'">Últimos movimientos</button>
-    </div>
+  </div>
 
-    <div>
-      <button class="btn-transferir" onclick="window.location.href='transferir.html'">Transferir</button>
-    </div>
+  <div class="disponible-card">
+    <label for="balance">Saldo disponible:</label>
+    <h3 class="saldo">60000</h3>
+    <button class="btn-mov" onclick="window.location.href='transacciones.html'">Últimos movimientos</button>
+  </div>
+
+  <div>
+    <button class="btn-transferir" onclick="window.location.href='transferir.html'">Transferir</button>
+  </div>
   <!-- <ul>
     <li><a href="#">Opción 1: Perfil</a></li>
     <li><a href="#">Opción 2: Configuración</a></li>
@@ -64,9 +81,10 @@
     <li><a href="index.html">Opción 4: Salir</a></li>
   </ul> -->
   <button onclick="window.location.href='login.html'">
-  Cerrar sesión
-</button>
+    Cerrar sesión
+  </button>
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="../js/menu.js"></script>
 </body>
+
 </html>
