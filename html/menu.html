@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú</title>
+    <style>
+      body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      padding: 20px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+      .disponible-card{
+      width: 400px;
+      padding: 15px;
+      background-color: #ffffff;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      }
+      #panel {
+  display: none;
+}
+    </style>
+</head>
+<body>
+  <nav class="navbar ">
+    <h1>Bienvenido a tu wallet</h1>
+    <button onclick="window.location.href='login.html'">
+  Cerrar sesión
+</button>
+<a href="login.html" class="btn btn-outline-secondary btn-sm">Cerrar Sesión</a>
+  </nav>
+    <div class="datos-card">
+      <button id="btn-toggle" class="btn">Datos de la cuenta</button>
+
+      <div id="panel">
+          <p>Nombre</p>
+          <p>RUT</p>
+          <p>Numero de cuenta: xxx-xxx-xxx </p>
+      </div>
+
+    </div>
+
+    <div class="disponible-card">
+      <label for="balance">Saldo disponible:</label>
+      <h3 class="saldo">60000</h3>
+      <button class="btn-mov" onclick="window.location.href='transacciones.html'">Últimos movimientos</button>
+    </div>
+
+    <div>
+      <button class="btn-transferir" onclick="window.location.href='transferir.html'">Transferir</button>
+    </div>
+  <!-- <ul>
+    <li><a href="#">Opción 1: Perfil</a></li>
+    <li><a href="#">Opción 2: Configuración</a></li>
+    <li><a href="#">Opción 3: Reportes</a></li>
+    <li><a href="index.html">Opción 4: Salir</a></li>
+  </ul> -->
+  <button onclick="window.location.href='login.html'">
+  Cerrar sesión
+</button>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="../js/menu.js"></script>
+</body>
+</html>

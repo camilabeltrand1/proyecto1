@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Wallet - Depositar</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <style>
+        body {
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        
+
+        .btn-back {
+            margin-bottom: 15px;
+            padding: 6px 12px;
+            background-color: #dd2929;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Depositar</h2>
+        <h3>Tu saldo actual es: $<span id="saldo">60000</span> </h3>
+        <form id="depositForm">
+            <div class="form-group">
+                <label for="depositAmount">Monto a depositar:</label>
+                <input type="number" class="form-control" id="depositAmount" placeholder="Enter amount">
+            </div>
+            <div id="alerta-login" class="alert d-none" role="alert"></div>
+            <button type="submit" id="btn-deposit" class="btn btn-primary">Realizar depósito</button>
+            <!-- <div id="alerta-deposit" class="alert d-none" role="alert"></div> -->
+        </form>
+        <button class="btn-back" onclick="window.location.href='menu.html'">volver</button>
+</body>
+        <!-- <a href="menu.html" class="btn btn-secondary">Volver al Menú Principal</a>-->
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="../js/depositar.js"></script>
+</body>
+
+</html>
