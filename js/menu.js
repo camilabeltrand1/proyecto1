@@ -1,13 +1,14 @@
 $(function () {
-    // slideToggle con parámetro simple
-    $("#btn-slidetoggle").on("click", function () {
-        // Alterna entre slideDown y slideUp automáticamente
-        $("#panel").slideToggle("slow"); // palabra clave
-        // También podrías usar un número: $("#panel").slideToggle(1000);
-    });
+    const nombreUsuario = "Vera Rubin";
+    $("#nombre-usuario").text(nombreUsuario);
+
+    $("#btn-logout").on("click", function () {
+    window.location.href = "login.html";
+  });
 
 
-    $("#btn-toggle").on("click", function () {
-        $("#panel").toggle(); // aparece y desaparece sin animación
+    $("#btn-datoscuenta").on("click", function () {
+        $("#panel").slideToggle(300); // aparece y desaparece sin animación
+        $("#icon-toggle").toggleClass("bi-chevron-down bi-chevron-up");
     });
 });

@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Últimos Movimientos</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
     <style>
         .movimientos {
             width: 100%;
@@ -29,8 +32,52 @@
 </head>
 
 <body>
-    <h1>Últimos movimientos</h1>
-    <table>
+    <header class="top-bar">
+        <button class="btn-icon" onclick="window.location.href='menu.html'">
+            <i class="bi bi-arrow-left"></i>
+        </button>
+
+        <h2 class="title">Últimos Movimientos</h2>
+
+        <img src="/img/avatar_perfil.jpg" class="avatar" alt="Avatar">
+    </header>
+
+    <div class="card p-3 mb-4 shadow-sm border-0 bg-white">
+        <div class="row text-center">
+            <div class="col border-end">
+                <p class="text-muted small mb-0">Saldo Inicial</p>
+                <h4 class="fw-bold text-secondary mb-0">$<span id="saldo-inicial">0</span></h4>
+            </div>
+            <div class="col">
+                <p class="text-muted small mb-0">Saldo Actual</p>
+                <h4 class="fw-bold text-primary mb-0">$<span id="saldo-final">0</span></h4>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0">
+        <div class="card-header bg-white fw-bold">
+            Historial reciente
+        </div>
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead class="table-light">
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Detalle</th>
+                        <th class="text-end">Monto</th>
+                    </tr>
+                </thead>
+                <tbody id="lista-movimientos">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+
+
+    <!-- <table>
         <thead>
             <tr>
                 <th>Fecha</th>
@@ -43,30 +90,31 @@
         <tbody>
             <tr>
                 <td>29/12/2025</td>
-                <td>Traspaso De: Motion Limitada</td>
-                <td>Internet</td>
+                <td>Traspaso De Juanita Perez</td>
+                <td> </td>
                 <td>$ 10.126</td>
                 <td>$ 859.321</td>
             </tr>
 
             <tr>
                 <td>29/12/2025</td>
-                <td>Traspaso De: Eduardo Patricio Jara</td>
-                <td>Internet</td>
+                <td>Traspaso De: Eduardo Jara</td>
+                <td> </td>
                 <td>$ 26.600</td>
                 <td>$ 849.195</td>
             </tr>
 
             <tr>
                 <td>29/12/2025</td>
-                <td>Pago: Fondo Crédito </td>
-                <td>Iquique </td>
-                <td>$ 96.246</td>
+                <td>Pago: Supermercado </td>
+                <td>$ 96.246 </td>
+                <td> </td>
                 <td>$ 722.595</td>
             </tr>
         </tbody>
-    </table>
-    <button class="btn-back" onclick="window.location.href='menu.html'">volver</button>
+    </table> -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/js/transacciones.js"></script>
 </body>
 
 </html>

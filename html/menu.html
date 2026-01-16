@@ -7,82 +7,60 @@
   <title>Menú</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+
   <style>
     body {
-      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      font-family: system-ui, sans-serif;
       background-color: #f4f6f8;
       padding: 20px;
     }
-    .header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 16px;
-  background-color: pink;
-}
-
-    h1 {
-      margin-bottom: 10px;
-    } 
-    .disponible-card {
-      width: 400px;
-      padding: 15px;
-      background-color: #ffffff;
-      border-radius: 10px;
-      border: 1px solid #ddd;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-      display: flex;
-      flex-direction: column;
-    }
-
-    #panel {
-      display: none;
-    }
+    
   </style>
 </head>
 
 <body>
-  <header>
-  <nav class="navbar navbar-light bg-light px-4">
-    <h1 class="mb-0">Bienvenido a tu wallet</h1>
-
-    <button class="btn btn-outline-danger"
-      onclick="window.location.href='login.html'">
-      Cerrar sesión
-    </button>
-  </nav>
-</header>
-
-
-  <div class="datos-card">
-    <button id="btn-toggle" class="btn">Datos de la cuenta</button>
-
-    <div id="panel">
-      <p>Nombre</p>
-      <p>RUT</p>
-      <p>Numero de cuenta: xxx-xxx-xxx </p>
+  <header class="header">
+    <div class="user-info">
+      <img src="/img/avatar_perfil.jpg" class="avatar">
+      <h2>Hola, <span id="nombre-usuario"></span></h2>
     </div>
+      <button class="btn-logout" id="btn-logout" onclick="window.location.href='login.html'">
+        Cerrar sesión
+      </button>
+  </header>
 
-  </div>
+  <main>
+    <section class="card datos-card">
+      <button id="btn-datoscuenta" class="btn-datoscuenta"><i id="icon-toggle" class="bi bi-chevron-down me-1"></i>Datos
+        de la cuenta
+      </button>
+      <div id="panel">
+        <p class="name">Vera Rubin</p>
+        <p class="rut">10.234.567-8</p>
+        <p class="account">Cuenta Vista -- 123-456-789</p>
+      </div>
+    </section>
 
-  <div class="disponible-card">
-    <label for="balance">Saldo disponible:</label>
-    <h3 class="saldo">60000</h3>
-    <button class="btn-mov" onclick="window.location.href='transacciones.html'">Últimos movimientos</button>
-  </div>
+    <section class="disponible-card">
+      <label for="balance" class=" mb-0">Saldo disponible:</label>
+      <h3 class="saldo fw-bold">$<span id="saldo-display">60000</span></h3>
+      <button class="mov-btn" onclick="location.href='transacciones.html'">Últimos movimientos</button>
+    </section>
 
-  <div>
-    <button class="btn-transferir" onclick="window.location.href='transferir.html'">Transferir</button>
-  </div>
-  <!-- <ul>
-    <li><a href="#">Opción 1: Perfil</a></li>
-    <li><a href="#">Opción 2: Configuración</a></li>
-    <li><a href="#">Opción 3: Reportes</a></li>
-    <li><a href="index.html">Opción 4: Salir</a></li>
-  </ul> -->
-  <button onclick="window.location.href='login.html'">
-    Cerrar sesión
-  </button>
+    <section class="btn-actions">
+      <button class="transfer-btn" onclick="location.href='transferir.html'">Transferir</button>
+      <button class="deposit-btn secondary" onclick="location.href='deposit.html'">Depositar</button>
+
+    </section>
+
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="../js/menu.js"></script>
 </body>
